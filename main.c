@@ -8,12 +8,10 @@ int main(void)
     {
         printf("NO");
     }
-    else if (n < 0)
+    else (n < 0)
     {
         printf("Error");
     }
-    else
-    {
     
 
         if (n % 3 == 0)
