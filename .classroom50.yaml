@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0508"
+secret: "nmm2dsr0"
+owner:
+  username: "Inaba178A"
+  id: 337895539
+  accepted_at: "2026-12-20T04:25:46Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0508-ai_vs_human"
+  branch: "main"
